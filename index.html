@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>L.E. Dog-Cut 62 | Hundesalon & Wellness in Leipzig</title>
+  <title>Beispiel-Salon 62 | Hundesalon & Wellness (Demo)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
@@ -25,15 +25,8 @@
       --transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'Outfit', sans-serif;
@@ -49,17 +42,13 @@
       line-height: 1.15;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .container {
       width: min(1180px, 92%);
       margin: 0 auto;
     }
 
-    /* Navigation */
     header {
       position: fixed;
       top: 0;
@@ -118,9 +107,7 @@
       transition: var(--transition);
     }
 
-    nav a:hover {
-      color: var(--dark);
-    }
+    nav a:hover { color: var(--dark); }
 
     .btn {
       display: inline-flex;
@@ -167,7 +154,6 @@
       color: var(--dark);
     }
 
-    /* Hero Section */
     .hero {
       padding: 150px 0 90px;
       position: relative;
@@ -270,7 +256,6 @@
       color: var(--muted);
     }
 
-    /* Hero Feature Card (Bild-Ersatz durch edles Info-Card-Design) */
     .hero-card {
       background: var(--dark);
       color: #fff;
@@ -306,10 +291,7 @@
       font-weight: 600;
     }
 
-    .hero-card h3 {
-      font-size: 1.8rem;
-      margin-bottom: 10px;
-    }
+    .hero-card h3 { font-size: 1.8rem; margin-bottom: 10px; }
 
     .hero-card p {
       color: rgba(255, 255, 255, 0.72);
@@ -317,10 +299,7 @@
       margin-bottom: 26px;
     }
 
-    .highlight-list {
-      display: grid;
-      gap: 14px;
-    }
+    .highlight-list { display: grid; gap: 14px; }
 
     .highlight-row {
       display: flex;
@@ -343,20 +322,10 @@
       flex-shrink: 0;
     }
 
-    .highlight-row strong {
-      display: block;
-      font-size: 0.95rem;
-    }
+    .highlight-row strong { display: block; font-size: 0.95rem; }
+    .highlight-row span { font-size: 0.82rem; color: rgba(255, 255, 255, 0.65); }
 
-    .highlight-row span {
-      font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.65);
-    }
-
-    /* Sections */
-    section {
-      padding: 96px 0;
-    }
+    section { padding: 96px 0; }
 
     .section-header {
       text-align: center;
@@ -380,12 +349,8 @@
       margin-bottom: 16px;
     }
 
-    .section-header p {
-      color: var(--muted);
-      font-size: 1.04rem;
-    }
+    .section-header p { color: var(--muted); font-size: 1.04rem; }
 
-    /* Services Grid */
     .services-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -420,17 +385,8 @@
       margin-bottom: 22px;
     }
 
-    .service-card h3 {
-      font-size: 1.4rem;
-      margin-bottom: 10px;
-      color: var(--dark);
-    }
-
-    .service-card p {
-      color: var(--muted);
-      font-size: 0.96rem;
-      margin-bottom: 22px;
-    }
+    .service-card h3 { font-size: 1.4rem; margin-bottom: 10px; color: var(--dark); }
+    .service-card p { color: var(--muted); font-size: 0.96rem; margin-bottom: 22px; }
 
     .service-price {
       font-weight: 700;
@@ -443,10 +399,7 @@
       border-top: 1px solid var(--border);
     }
 
-    /* Interactive Calculator */
-    .calc-section {
-      background: var(--surface-alt);
-    }
+    .calc-section { background: var(--surface-alt); }
 
     .calc-wrapper {
       background: var(--surface);
@@ -458,25 +411,11 @@
       overflow: hidden;
     }
 
-    .calc-controls {
-      padding: 44px;
-    }
+    .calc-controls { padding: 44px; }
+    .calc-controls h3 { font-size: 1.8rem; margin-bottom: 8px; }
+    .calc-controls > p { color: var(--muted); margin-bottom: 28px; font-size: 0.96rem; }
 
-    .calc-controls h3 {
-      font-size: 1.8rem;
-      margin-bottom: 8px;
-    }
-
-    .calc-controls > p {
-      color: var(--muted);
-      margin-bottom: 28px;
-      font-size: 0.96rem;
-    }
-
-    .option-group {
-      margin-bottom: 26px;
-    }
-
+    .option-group { margin-bottom: 26px; }
     .option-label {
       display: block;
       font-weight: 600;
@@ -485,11 +424,7 @@
       color: var(--dark);
     }
 
-    .chip-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
+    .chip-group { display: flex; flex-wrap: wrap; gap: 10px; }
 
     .chip {
       padding: 10px 18px;
@@ -503,20 +438,10 @@
       transition: var(--transition);
     }
 
-    .chip:hover {
-      border-color: var(--accent);
-    }
+    .chip:hover { border-color: var(--accent); }
+    .chip.active { background: var(--dark); color: #fff; border-color: var(--dark); }
 
-    .chip.active {
-      background: var(--dark);
-      color: #fff;
-      border-color: var(--dark);
-    }
-
-    .checkbox-list {
-      display: grid;
-      gap: 10px;
-    }
+    .checkbox-list { display: grid; gap: 10px; }
 
     .check-item {
       display: flex;
@@ -529,24 +454,9 @@
       transition: var(--transition);
     }
 
-    .check-item:hover {
-      border-color: var(--accent);
-    }
-
-    .check-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.92rem;
-      font-weight: 500;
-    }
-
-    .check-item input {
-      accent-color: var(--accent);
-      width: 17px;
-      height: 17px;
-      cursor: pointer;
-    }
+    .check-item:hover { border-color: var(--accent); }
+    .check-left { display: flex; align-items: center; gap: 10px; font-size: 0.92rem; font-weight: 500; }
+    .check-item input { accent-color: var(--accent); width: 17px; height: 17px; cursor: pointer; }
 
     .calc-summary {
       background: var(--dark);
@@ -565,11 +475,7 @@
       margin: 12px 0 6px;
     }
 
-    .summary-note {
-      color: rgba(255, 255, 255, 0.65);
-      font-size: 0.88rem;
-      margin-bottom: 26px;
-    }
+    .summary-note { color: rgba(255, 255, 255, 0.65); font-size: 0.88rem; margin-bottom: 26px; }
 
     .summary-details {
       border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -581,18 +487,9 @@
       font-size: 0.92rem;
     }
 
-    .summary-row {
-      display: flex;
-      justify-content: space-between;
-      color: rgba(255, 255, 255, 0.85);
-    }
+    .summary-row { display: flex; justify-content: space-between; color: rgba(255, 255, 255, 0.85); }
 
-    /* Why Us / Process */
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
+    .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 
     .step-card {
       background: var(--surface);
@@ -609,17 +506,9 @@
       line-height: 1;
     }
 
-    .step-card h4 {
-      font-size: 1.15rem;
-      margin-bottom: 8px;
-    }
+    .step-card h4 { font-size: 1.15rem; margin-bottom: 8px; }
+    .step-card p { font-size: 0.92rem; color: var(--muted); }
 
-    .step-card p {
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-
-    /* Contact & Booking */
     .contact-grid {
       display: grid;
       grid-template-columns: 0.95fr 1.05fr;
@@ -634,15 +523,8 @@
       border-radius: 28px;
     }
 
-    .contact-info h3 {
-      font-size: 2rem;
-      margin-bottom: 14px;
-    }
-
-    .contact-info > p {
-      color: rgba(255, 255, 255, 0.72);
-      margin-bottom: 30px;
-    }
+    .contact-info h3 { font-size: 2rem; margin-bottom: 14px; }
+    .contact-info > p { color: rgba(255, 255, 255, 0.72); margin-bottom: 30px; }
 
     .info-block {
       margin-bottom: 22px;
@@ -650,11 +532,7 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
-    .info-block:last-child {
-      margin-bottom: 0;
-      padding-bottom: 0;
-      border-bottom: none;
-    }
+    .info-block:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
 
     .info-block small {
       display: block;
@@ -666,10 +544,7 @@
       font-weight: 600;
     }
 
-    .info-block a, .info-block span {
-      font-size: 1.1rem;
-      font-weight: 500;
-    }
+    .info-block a, .info-block span { font-size: 1.1rem; font-weight: 500; }
 
     .booking-form {
       background: var(--surface);
@@ -679,24 +554,10 @@
       box-shadow: var(--shadow);
     }
 
-    .booking-form h3 {
-      font-size: 1.7rem;
-      margin-bottom: 22px;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-
-    .form-group {
-      margin-bottom: 16px;
-    }
-
-    .form-group.full {
-      grid-column: 1 / -1;
-    }
+    .booking-form h3 { font-size: 1.7rem; margin-bottom: 22px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group.full { grid-column: 1 / -1; }
 
     label {
       display: block;
@@ -724,10 +585,7 @@
       background: #fff;
     }
 
-    textarea {
-      resize: vertical;
-      min-height: 110px;
-    }
+    textarea { resize: vertical; min-height: 110px; }
 
     .form-success {
       display: none;
@@ -740,7 +598,6 @@
       font-size: 0.94rem;
     }
 
-    /* Footer */
     footer {
       padding: 40px 0;
       border-top: 1px solid var(--border);
@@ -756,33 +613,17 @@
       gap: 16px;
     }
 
-    /* Reveal Animation */
     .reveal {
       opacity: 0;
       transform: translateY(24px);
       transition: opacity 0.7s ease, transform 0.7s ease;
     }
 
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    /* Responsive */
     @media (max-width: 960px) {
-      .hero-grid,
-      .calc-wrapper,
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .steps-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .hero-grid, .calc-wrapper, .contact-grid { grid-template-columns: 1fr; }
+      .services-grid, .steps-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (max-width: 680px) {
@@ -798,47 +639,22 @@
         box-shadow: var(--shadow);
         display: none;
       }
-
-      nav.open {
-        display: block;
-      }
-
-      nav ul {
-        flex-direction: column;
-        gap: 16px;
-      }
-
-      .mobile-toggle {
-        display: block;
-      }
-
-      .header-cta {
-        display: none;
-      }
-
-      .services-grid,
-      .steps-grid,
-      .form-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .calc-controls,
-      .calc-summary,
-      .booking-form,
-      .contact-info {
-        padding: 28px;
-      }
+      nav.open { display: block; }
+      nav ul { flex-direction: column; gap: 16px; }
+      .mobile-toggle { display: block; }
+      .header-cta { display: none; }
+      .services-grid, .steps-grid, .form-grid { grid-template-columns: 1fr; }
+      .calc-controls, .calc-summary, .booking-form, .contact-info { padding: 28px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
   <header id="header">
     <div class="container nav-inner">
       <a href="#" class="logo">
         <span class="logo-badge">62</span>
-        <span>L.E. DOG-CUT 62</span>
+        <span>BEISPIEL-SALON 62</span>
       </a>
 
       <nav id="nav">
@@ -855,18 +671,17 @@
     </div>
   </header>
 
-  <!-- Hero -->
   <section class="hero">
     <div class="container hero-grid">
       <div>
         <div class="eyebrow">
           <span class="eyebrow-dot"></span>
-          Hundesalon & Wellness in Leipzig
+          Hundesalon & Wellness · Demo-Entwurf
         </div>
         <h1>Stilvolle Pflege mit <span>Herz & Ruhe</span> für Ihren Vierbeiner.</h1>
         <p>
-          Bei <strong>L.E. Dog-Cut 62</strong> steht das Wohlbefinden Ihres Hundes an erster Stelle.
-          Von rassetypischen Schnitten über schonendes Trimmen bis hin zum bequemen Hol- und Bringdienst in Leipzig.
+          Bei <strong>Beispiel-Salon 62</strong> (Vorschau für <code>example.de</code>) steht das Wohlbefinden Ihres Hundes an erster Stelle.
+          Von rassetypischen Schnitten über schonendes Trimmen bis hin zum Hol- und Bringdienst.
         </p>
 
         <div class="hero-actions">
@@ -884,7 +699,7 @@
             <span>Sanfte Pflegeprodukte</span>
           </div>
           <div class="trust-item">
-            <strong>Leipzig</strong>
+            <strong>Beispielstadt</strong>
             <span>Mit Hol- & Bringdienst</span>
           </div>
         </div>
@@ -892,8 +707,8 @@
 
       <div class="hero-card reveal">
         <div class="hero-card-top">
-          <span class="pill-gold">Salon-Spezial</span>
-          <span style="font-size:0.85rem; color:rgba(255,255,255,0.6);">Direkt erreichbar</span>
+          <span class="pill-gold">Demo-Vorschau</span>
+          <span style="font-size:0.85rem; color:rgba(255,255,255,0.6);">Platzhalter-Daten</span>
         </div>
         <h3>Pflege & Wellness für Ihr Tier</h3>
         <p>Individuell abgestimmt auf Rasse, Felltyp und Charakter – vom Welpen bis zum Senior.</p>
@@ -925,7 +740,7 @@
             </div>
             <div>
               <strong>Hol- und Bringdienst</strong>
-              <span>Komfortabel im Stadtgebiet Leipzig</span>
+              <span>Komfortabel im Stadtgebiet (Beispiel)</span>
             </div>
           </div>
         </div>
@@ -933,7 +748,6 @@
     </div>
   </section>
 
-  <!-- Services -->
   <section id="leistungen">
     <div class="container">
       <div class="section-header reveal">
@@ -1022,7 +836,7 @@
             <p>Keine Zeit oder kein Auto? Wir holen Ihren Liebling sicher und pünktlich bei Ihnen ab und bringen ihn frisch gepflegt wieder nach Hause.</p>
           </div>
           <div class="service-price">
-            <span>Leipzig & Umgebung</span>
+            <span>Beispiel-Region</span>
             <span>auf Anfrage</span>
           </div>
         </article>
@@ -1030,7 +844,6 @@
     </div>
   </section>
 
-  <!-- Interactive Price Estimator -->
   <section id="rechner" class="calc-section">
     <div class="container">
       <div class="calc-wrapper reveal">
@@ -1076,7 +889,7 @@
               <label class="check-item">
                 <span class="check-left">
                   <input type="checkbox" class="extra-check" value="15" data-label="Hol- & Bringdienst">
-                  <span>Hol- & Bringdienst (Leipzig)</span>
+                  <span>Hol- & Bringdienst (Beispiel)</span>
                 </span>
                 <strong>+15 €</strong>
               </label>
@@ -1114,7 +927,6 @@
     </div>
   </section>
 
-  <!-- Process -->
   <section id="ablauf">
     <div class="container">
       <div class="section-header reveal">
@@ -1148,36 +960,35 @@
     </div>
   </section>
 
-  <!-- Contact -->
   <section id="kontakt" style="padding-top: 20px;">
     <div class="container contact-grid">
       <div class="contact-info reveal">
-        <h3>L.E. Dog-Cut 62</h3>
-        <p>Wir freuen uns darauf, Sie und Ihren Vierbeiner in unserem Salon in Leipzig begrüßen zu dürfen.</p>
+        <h3>Beispiel-Salon 62</h3>
+        <p>Unverbindliche Demo-Ansicht mit Platzhalterdaten für die Kundenpräsentation.</p>
 
         <div class="info-block">
-          <small>Telefon & Terminvereinbarung</small>
-          <a href="tel:+491603783384">0160 3783384</a>
+          <small>Telefon (Beispiel)</small>
+          <a href="tel:+491600000000">0160 0000000</a>
         </div>
 
         <div class="info-block">
-          <small>Standort</small>
-          <span>Leipzig, Sachsen</span>
+          <small>Adresse (Beispiel)</small>
+          <span>Musterstraße 12, 00000 Beispielstadt</span>
         </div>
 
         <div class="info-block">
-          <small>Service</small>
-          <span>Pflege & Wellness für Ihr Tier · Hol- und Bringdienst</span>
+          <small>E-Mail (Beispiel)</small>
+          <a href="mailto:kontakt@example.de">kontakt@example.de</a>
         </div>
 
         <div class="info-block">
-          <small>Öffnungszeiten</small>
-          <span>Termine nach individueller Vereinbarung</span>
+          <small>Öffnungszeiten (Beispiel)</small>
+          <span>Mo–Fr nach Vereinbarung</span>
         </div>
       </div>
 
       <form class="booking-form reveal" id="bookingForm">
-        <h3>Unverbindliche Terminanfrage</h3>
+        <h3>Unverbindliche Terminanfrage (Demo)</h3>
         <div class="form-grid">
           <div class="form-group">
             <label for="ownerName">Ihr Name</label>
@@ -1185,11 +996,11 @@
           </div>
           <div class="form-group">
             <label for="phone">Telefonnummer</label>
-            <input type="tel" id="phone" placeholder="0160 ..." required />
+            <input type="tel" id="phone" placeholder="0160 0000000" required />
           </div>
           <div class="form-group">
             <label for="dogBreed">Hunderasse & Größe</label>
-            <input type="text" id="dogBreed" placeholder="z.B. Yorkshire Terrier, klein" required />
+            <input type="text" id="dogBreed" placeholder="z. B. Terrier, klein" required />
           </div>
           <div class="form-group">
             <label for="serviceSelect">Gewünschte Leistung</label>
@@ -1203,57 +1014,47 @@
           </div>
           <div class="form-group full">
             <label for="message">Nachricht / Wunschtermin</label>
-            <textarea id="message" placeholder="Teilen Sie uns gerne Ihren Wunschtag oder Besonderheiten Ihres Hundes mit..."></textarea>
+            <textarea id="message" placeholder="Beispiel: Wunschtermin am Dienstag Nachmittag..."></textarea>
           </div>
         </div>
         <button type="submit" class="btn btn-primary" style="width:100%;">Anfrage absenden</button>
         <div class="form-success" id="formSuccess">
-          Vielen Dank! Ihre Anfrage wurde für die Vorschau erfasst. Im Live-Betrieb wird diese direkt an den Salon weitergeleitet.
+          Demo-Hinweis: Diese Anfrage wird lokal nicht versendet und enthält nur Platzhalterdaten.
         </div>
       </form>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer>
     <div class="container footer-inner">
-      <div>© <span id="year"></span> L.E. Dog-Cut 62 · Hundesalon Leipzig</div>
-      <div>Pflege & Wellness für Ihr Tier</div>
+      <div>© <span id="year"></span> Beispiel-Salon 62 · Demo auf example.de</div>
+      <div>Platzhalter-Seite · Kein echter Versand von Daten</div>
     </div>
   </footer>
 
   <script>
-    // Header scroll effect
     const header = document.getElementById('header');
     window.addEventListener('scroll', () => {
       header.classList.toggle('scrolled', window.scrollY > 40);
     });
 
-    // Mobile menu
     const mobileToggle = document.getElementById('mobileToggle');
     const nav = document.getElementById('nav');
-    mobileToggle.addEventListener('click', () => {
-      nav.classList.toggle('open');
-    });
+    mobileToggle.addEventListener('click', () => nav.classList.toggle('open'));
     nav.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => nav.classList.remove('open'));
     });
 
-    // Current year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Scroll reveal animation
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
+        if (entry.isIntersecting) entry.target.classList.add('visible');
       });
     }, { threshold: 0.12 });
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // Interactive Price Estimator
     let basePrice = 45;
     let serviceAdd = 0;
     let currentSizeLabel = 'Klein (bis 10 kg)';
@@ -1302,7 +1103,6 @@
 
     extraChecks.forEach(cb => cb.addEventListener('change', updateCalculator));
 
-    // Apply calculator selection to booking form
     document.getElementById('applyToForm').addEventListener('click', () => {
       const dogBreed = document.getElementById('dogBreed');
       const serviceSelect = document.getElementById('serviceSelect');
@@ -1317,7 +1117,6 @@
       document.getElementById('kontakt').scrollIntoView({ behavior: 'smooth' });
     });
 
-    // Booking form submit (Demo)
     document.getElementById('bookingForm').addEventListener('submit', (e) => {
       e.preventDefault();
       document.getElementById('formSuccess').style.display = 'block';
