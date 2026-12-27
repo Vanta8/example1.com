@@ -1,0 +1,699 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f6f1">
+<meta name="description" content="L.E. Dog Cut 62 – liebevolle Fellpflege für Hunde in Leipzig.">
+<title>L.E. Dog Cut 62 | Fellpflege mit Herz</title>
+
+<style>
+:root {
+  --bg: #f8f6f1;
+  --white: #fffefa;
+  --dark: #292b27;
+  --text: #62645c;
+  --brown: #92745c;
+  --brown-dark: #72573f;
+  --sage: #dce3d6;
+  --line: #e9e5dc;
+  --radius: 22px;
+  --shadow: 0 15px 45px rgba(48, 43, 35, .07);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--dark);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+.container { width: min(1120px, 90%); margin: auto; }
+.demo {
+  background: #e8dfd1;
+  color: #594b3d;
+  text-align: center;
+  font-size: 12px;
+  padding: 7px 12px;
+  letter-spacing: .04em;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(248,246,241,.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.nav {
+  min-height: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: bold;
+}
+.logo-mark {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: var(--sage);
+  border-radius: 50%;
+  font-size: 22px;
+}
+.logo small {
+  display: block;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  font-size: 9px;
+  letter-spacing: .19em;
+  font-weight: normal;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 13px;
+  color: #55574f;
+}
+.nav-links a:hover { color: var(--brown-dark); }
+.nav-cta, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--brown-dark);
+  color: white;
+  padding: 13px 22px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: .2s ease;
+}
+.nav-cta:hover, .btn:hover {
+  background: #4f3c2c;
+  transform: translateY(-2px);
+}
+.menu-btn {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+.hero { padding: 85px 0 90px; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 65px;
+}
+.eyebrow {
+  color: var(--brown-dark);
+  font-size: 11px;
+  letter-spacing: .2em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: normal; }
+h1 {
+  font-size: clamp(43px, 6vw, 72px);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  margin-bottom: 23px;
+}
+h1 em { color: var(--brown); font-weight: normal; }
+.hero-copy {
+  max-width: 470px;
+  color: var(--text);
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn-light {
+  border: 1px solid #d9d2c7;
+  border-radius: 50px;
+  padding: 12px 21px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.btn-light:hover { background: white; }
+.hero-art {
+  min-height: 430px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  border-radius: 48% 48% 30px 30px;
+  background: #e7e8dc;
+  overflow: hidden;
+}
+.hero-art::before {
+  content: "";
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  background: #f7f3e9;
+  top: 55px;
+}
+.hero-dog {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(130px, 19vw, 210px);
+  filter: drop-shadow(0 18px 12px rgba(61,48,35,.12));
+}
+.art-note {
+  position: absolute;
+  bottom: 23px;
+  left: 25px;
+  background: var(--white);
+  border-radius: 14px;
+  padding: 12px 17px;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  box-shadow: var(--shadow);
+}
+.art-note span {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  color: var(--text);
+}
+.section { padding: 88px 0; }
+.section-white { background: var(--white); }
+.section-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 48px;
+}
+.section-heading h2 {
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+.section-heading p { color: var(--text); font-size: 14px; }
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.feature {
+  background: var(--bg);
+  padding: 29px;
+  border-radius: var(--radius);
+}
+.feature-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  background: var(--sage);
+  border-radius: 15px;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+.feature h3 { font-size: 21px; margin-bottom: 8px; }
+.feature p { font-size: 13px; color: var(--text); }
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+.service {
+  padding: 27px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: .2s;
+}
+.service:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+.service .symbol { font-size: 25px; margin-bottom: 15px; }
+.service h3 { font-size: 20px; margin-bottom: 9px; }
+.service p { color: var(--text); font-size: 13px; }
+.price-intro {
+  max-width: 650px;
+  margin: -22px auto 35px;
+  text-align: center;
+  color: var(--text);
+  font-size: 13px;
+}
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+}
+.price-card {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px;
+}
+.price-card h3 { font-size: 21px; margin-bottom: 18px; }
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.price-row:last-child { border-bottom: 0; }
+.price-row span { color: var(--text); }
+.price-row strong { color: var(--brown-dark); white-space: nowrap; }
+.price-note {
+  background: #e9ede4;
+  color: #4e5948;
+  border-radius: 15px;
+  padding: 17px 20px;
+  margin-top: 20px;
+  font-size: 12px;
+}
+.extra-price {
+  margin-top: 17px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 23px 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+.extra-price h3 { font-size: 20px; }
+.extra-price p { color: var(--text); font-size: 12px; }
+.extra-price strong { color: var(--brown-dark); font-size: 21px; }
+.about-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: 65px;
+}
+.about-art {
+  min-height: 370px;
+  border-radius: 45% 45% 25px 25px;
+  background: var(--sage);
+  display: grid;
+  place-items: center;
+  font-size: 150px;
+}
+.about-text h2 {
+  font-size: clamp(32px, 4vw, 45px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+.about-text p { color: var(--text); font-size: 14px; margin-bottom: 15px; }
+.about-list {
+  list-style: none;
+  margin: 20px 0 25px;
+}
+.about-list li { margin: 9px 0; font-size: 13px; }
+.about-list li::before {
+  content: "✓";
+  color: var(--brown-dark);
+  font-weight: bold;
+  margin-right: 10px;
+}
+.contact-box {
+  background: #e7e8dc;
+  padding: 55px;
+  border-radius: 30px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 30px;
+}
+.contact-box h2 { font-size: clamp(30px, 4vw, 43px); margin-bottom: 10px; }
+.contact-box p { color: #5d6256; font-size: 14px; }
+.contact-details { margin-top: 19px; }
+.contact-details div { margin: 7px 0; font-size: 13px; }
+footer {
+  padding: 38px 0;
+  border-top: 1px solid var(--line);
+  margin-top: 75px;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.footer-inner p { color: var(--text); font-size: 11px; }
+.footer-links { display: flex; gap: 20px; font-size: 11px; color: var(--text); }
+.legal-demo {
+  margin-top: 28px;
+  background: #f0e9df;
+  border-radius: 12px;
+  padding: 15px;
+  color: #62513e;
+  font-size: 11px;
+}
+@media(max-width: 800px) {
+  .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 38px; }
+  .hero { padding: 60px 0; }
+  .hero-art { min-height: 330px; }
+  .features, .service-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-box { grid-template-columns: 1fr; padding: 38px; }
+}
+@media(max-width: 600px) {
+  .nav { min-height: 68px; }
+  .menu-btn { display: block; }
+  .nav-cta { display: none; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    padding: 22px 5%;
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 17px;
+  }
+  .nav-links.open { display: flex; }
+  .features, .service-grid, .price-grid { grid-template-columns: 1fr; }
+  .section { padding: 65px 0; }
+  .section-heading { margin-bottom: 32px; }
+  .extra-price { align-items: flex-start; flex-direction: column; }
+  .hero-art { min-height: 290px; }
+  .about-art { min-height: 270px; font-size: 115px; }
+  .contact-box { padding: 28px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="demo">
+  UNVERBINDLICHER WEBSITE-ENTWURF · NICHT DIE OFFIZIELLE WEBSITE
+</div>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#start">
+      <span class="logo-mark">🐾</span>
+      <span>
+        L.E. DOG CUT 62
+        <small>FELLpflege MIT HERZ</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#start">Start</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#preise">Preise</a>
+      <a href="#salon">Über den Salon</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <a class="nav-cta" href="tel:+491603783384">Jetzt anrufen ↗</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Willkommen bei L.E. Dog Cut 62</div>
+      <h1>Für ein Fell,<br>das sich <em>wohlfühlt.</em></h1>
+      <p class="hero-copy">
+        Liebevolle Fellpflege, entspannte Momente und individuelle
+        Betreuung – damit sich Ihr Vierbeiner rundum wohlfühlt.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="tel:+491603783384">Termin telefonisch anfragen</a>
+        <a class="btn-light" href="#leistungen">Leistungen entdecken</a>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-label="Dekorative Hundeillustration">
+      <div class="hero-dog">🐶</div>
+      <div class="art-note">
+        Mit Ruhe und Sorgfalt
+        <span>Für kleine und große Vierbeiner</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-white">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Darauf kommt es an</div>
+      <h2>Pflege, die Vertrauen schafft.</h2>
+      <p>
+        Jeder Hund ist anders. Deshalb stehen eine respektvolle
+        Behandlung und das Wohlbefinden Ihres Tieres im Mittelpunkt.
+      </p>
+    </div>
+
+    <div class="features">
+      <article class="feature">
+        <div class="feature-icon">♡</div>
+        <h3>Mit Geduld</h3>
+        <p>Eine entspannte Atmosphäre und ein liebevoller Umgang mit Ihrem Vierbeiner.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">✂</div>
+        <h3>Individuelle Pflege</h3>
+        <p>Fellpflege passend zu Felltyp, Zustand und den Bedürfnissen Ihres Hundes.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-icon">🐾</div>
+        <h3>Für alle Größen</h3>
+        <p>Ob klein, mittelgroß oder groß – Hunde jeder Größe sind willkommen.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="leistungen">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Unser Angebot</div>
+      <h2>Alles für gepflegtes Fell.</h2>
+      <p>
+        Von der gründlichen Fellpflege bis zu kleinen Extras:
+        Entdecken Sie die angebotenen Leistungen.
+      </p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service">
+        <div class="symbol">🛁</div>
+        <h3>Baden & Föhnen</h3>
+        <p>Gründliche Reinigung und anschließendes Trocknen des Fells.</p>
+      </article>
+      <article class="service">
+        <div class="symbol">✂️</div>
+        <h3>Schneiden & Scheren</h3>
+        <p>Fellpflege und Schnitt passend zu Ihrem Hund.</p>
+      </article>
+      <article class="service">
+        <div class="symbol">🐕</div>
+        <h3>Auskämmen & Entfilzen</h3>
+        <p>Unterstützung bei Knoten, Verfilzungen und dichter Unterwolle.</p>
+      </article>
+      <article class="service">
+        <div class="symbol">🐾</div>
+        <h3>Krallenpflege</h3>
+        <p>Pflege der Krallen für ein angenehmes Laufgefühl.</p>
+      </article>
+      <article class="service">
+        <div class="symbol">🌿</div>
+        <h3>Ohrenpflege</h3>
+        <p>Ergänzende Pflege und Reinigung der Ohren.</p>
+      </article>
+      <article class="service">
+        <div class="symbol">✨</div>
+        <h3>Zahnpflege</h3>
+        <p>Zahnpflege mit Ultraschall als ergänzendes Angebot.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-white" id="preise">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Transparent & übersichtlich</div>
+      <h2>Unsere Preisliste.</h2>
+      <p>Die angegebenen Preise sind Einstiegspreise und richten sich nach der Größe des Hundes.</p>
+    </div>
+
+    <p class="price-intro">
+      Die genaue Einschätzung hängt unter anderem vom Fellzustand
+      und dem tatsächlichen Pflegeaufwand ab.
+    </p>
+
+    <div class="price-grid">
+      <article class="price-card">
+        <h3>Waschen, Föhnen & Schneiden</h3>
+        <div class="price-row"><span>Kleine Hunde</span><strong>ab 60 €</strong></div>
+        <div class="price-row"><span>Mittlere Hunde</span><strong>ab 70 €</strong></div>
+        <div class="price-row"><span>Große Hunde</span><strong>ab 90 €</strong></div>
+        <div class="price-row"><span>Ganz große Hunde</span><strong>ab 110 €</strong></div>
+      </article>
+
+      <article class="price-card">
+        <h3>Schneiden & Scheren</h3>
+        <div class="price-row"><span>Kleine Hunde</span><strong>ab 55 €</strong></div>
+        <div class="price-row"><span>Mittlere Hunde</span><strong>ab 65 €</strong></div>
+        <div class="price-row"><span>Große Hunde</span><strong>ab 80 €</strong></div>
+        <div class="price-row"><span>Ganz große Hunde</span><strong>ab 90 €</strong></div>
+      </article>
+
+      <article class="price-card">
+        <h3>Baden & Föhnen</h3>
+        <div class="price-row"><span>Kleine Hunde</span><strong>ab 50 €</strong></div>
+        <div class="price-row"><span>Mittlere Hunde</span><strong>ab 60 €</strong></div>
+        <div class="price-row"><span>Große Hunde</span><strong>ab 70 €</strong></div>
+        <div class="price-row"><span>Ganz große Hunde</span><strong>ab 95 €</strong></div>
+      </article>
+
+      <article class="price-card">
+        <h3>Auskämmen & Entfilzen</h3>
+        <div class="price-row"><span>Kleine Hunde</span><strong>ab 50 €</strong></div>
+        <div class="price-row"><span>Mittlere Hunde</span><strong>ab 60 €</strong></div>
+        <div class="price-row"><span>Große Hunde</span><strong>ab 70 €</strong></div>
+        <div class="price-row"><span>Ganz große Hunde</span><strong>ab 90 €</strong></div>
+      </article>
+
+      <article class="price-card">
+        <h3>Krallenpflege & Ohrenreinigung</h3>
+        <div class="price-row"><span>Kleine Hunde</span><strong>ab 10 €</strong></div>
+        <div class="price-row"><span>Mittlere Hunde</span><strong>ab 15 €</strong></div>
+        <div class="price-row"><span>Große Hunde</span><strong>ab 18 €</strong></div>
+        <div class="price-row"><span>Ganz große Hunde</span><strong>ab 18 €</strong></div>
+      </article>
+
+      <article class="price-card">
+        <h3>Weitere Pflege</h3>
+        <div class="price-row"><span>Zahnreinigung</span><strong>11 € / Sitzung</strong></div>
+        <div class="price-row"><span>Hol- und Bringservice</span><strong>Auf Anfrage</strong></div>
+        <div class="price-row"><span>Individuelle Termine</span><strong>Auf Anfrage</strong></div>
+      </article>
+    </div>
+
+    <div class="price-note">
+      <strong>Hinweis:</strong> Alle Preise sind „ab“-Preise.
+      Der endgültige Preis kann je nach Fellzustand und Aufwand variieren.
+      Bitte erfragen Sie den konkreten Preis vor der Behandlung.
+    </div>
+  </div>
+</section>
+
+<section class="section" id="salon">
+  <div class="container about-grid">
+    <div class="about-art">🐕</div>
+    <div class="about-text">
+      <div class="eyebrow">L.E. Dog Cut 62 · Leipzig</div>
+      <h2>Ein guter Besuch beginnt mit Vertrauen.</h2>
+      <p>
+        Das Wohlbefinden Ihres Hundes steht im Mittelpunkt.
+        In einer entspannten und respektvollen Atmosphäre
+        erhält Ihr Vierbeiner die Fellpflege, die zu ihm passt.
+      </p>
+      <p>
+        Der Salon bietet verschiedene Pflegeleistungen und
+        nimmt Hunde unabhängig von Größe und Gewicht an.
+      </p>
+      <ul class="about-list">
+        <li>Moderne, höhenverstellbare Hundebadewanne</li>
+        <li>Einstiegshilfe für den bequemeren Zugang</li>
+        <li>Verschiedene Pflegeleistungen aus einer Hand</li>
+        <li>Hol- und Bringservice laut Leistungsangebot</li>
+      </ul>
+      <a class="btn" href="#kontakt">Kontakt aufnehmen</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-white" id="kontakt">
+  <div class="container">
+    <div class="contact-box">
+      <div>
+        <div class="eyebrow">Wir freuen uns auf Sie</div>
+        <h2>Lust auf einen gepflegten Vierbeiner?</h2>
+        <p>Rufen Sie an und fragen Sie nach einem passenden Termin.</p>
+        <div class="contact-details">
+          <div>📍 Arthur-Hoffmann-Straße 62, 04107 Leipzig</div>
+          <div>☎ 0160 378 33 84</div>
+        </div>
+      </div>
+      <a class="btn" href="tel:+491603783384">Jetzt anrufen ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="logo">
+          <span class="logo-mark">🐾</span>
+          <span>L.E. DOG CUT 62<small>FELLPFLEGE MIT HERZ</small></span>
+        </div>
+        <p style="margin-top:12px">© <span id="year"></span> · Designentwurf von VANTA</p>
+      </div>
+      <div class="footer-links">
+        <a href="#impressum">Impressum</a>
+        <a href="#datenschutz">Datenschutz</a>
+        <a href="#start">Nach oben ↑</a>
+      </div>
+    </div>
+
+    <div class="legal-demo" id="impressum">
+      <strong>Impressum – noch nicht ausgefüllt</strong><br>
+      Für eine echte Veröffentlichung müssen die vom Betreiber
+      bestätigten Impressumsangaben hier korrekt eingefügt werden.
+    </div>
+    <div class="legal-demo" id="datenschutz">
+      <strong>Datenschutz – noch nicht ausgefüllt</strong><br>
+      Die Datenschutzerklärung muss vor Veröffentlichung anhand
+      der tatsächlich eingesetzten Dienste und Funktionen erstellt
+      und vom Betreiber geprüft werden.
+    </div>
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+  menuBtn.textContent = navLinks.classList.contains("open") ? "×" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+  });
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
